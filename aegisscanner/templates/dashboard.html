@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AegisScanner | Dashboard</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; background: #f0f4f8; min-height: 100vh; }
+        .navbar { background: linear-gradient(90deg, #001f3f 0%, #003d5c 100%); border-bottom: 4px solid #00a8e8; padding: 1rem 0; }
+        .navbar-brand { font-size: 1.3rem; font-weight: 700; letter-spacing: 1px; color: #fff !important; }
+        .sidebar { background: #1a2332; min-height: 100vh; box-shadow: 2px 0 16px rgba(0,0,0,0.12); }
+        .sidebar .nav-link { color: #a4b5cc; font-weight: 500; padding: 0.75rem 1rem; margin: 0.25rem 0; border-radius: 6px; transition: 0.2s; }
+        .sidebar .nav-link:hover { background: #00a8e8; color: #fff; }
+        .sidebar .nav-link.active { background: linear-gradient(90deg, #00a8e8 0%, #0087b3 100%); color: #fff; box-shadow: 0 2px 8px rgba(0,168,232,0.3); }
+        .dashboard-header { background: linear-gradient(135deg, #00a8e8 0%, #0087b3 100%); color: #fff; border-radius: 12px; padding: 2rem; margin-bottom: 2rem; box-shadow: 0 6px 20px rgba(0,168,232,0.2); }
+        .dashboard-header h1 { font-weight: 700; font-size: 1.8rem; margin: 0; }
+        .dashboard-header p { margin: 0.5rem 0 0 0; opacity: 0.95; }
+        .metric-card { background: #fff; border-radius: 12px; padding: 1.8rem; box-shadow: 0 2px 8px rgba(0,0,0,0.06); transition: transform 0.2s, box-shadow 0.2s; border-left: 5px solid #00a8e8; }
+        .metric-card:hover { transform: translateY(-4px); box-shadow: 0 8px 24px rgba(0,168,232,0.12); }
+        .metric-label { font-size: 0.9rem; color: #6b7d94; font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 0.5rem; }
+        .metric-value { font-size: 2.2rem; font-weight: 700; color: #001f3f; }
+        .metric-card.critical { border-left-color: #e63946; }
+        .metric-card.critical .metric-value { color: #e63946; }
+        .table-card { background: #fff; border-radius: 12px; box-shadow: 0 2px 8px rgba(0,0,0,0.06); overflow: hidden; margin-bottom: 2rem; }
+        .table-card thead { background: #e8f4ff; }
+        .table-card th { font-weight: 600; color: #001f3f; border: none; padding: 1rem; }
+        .table-card td { vertical-align: middle; padding: 1rem; border-bottom: 1px solid #e5ecf3; }
+        .table-card tbody tr:hover { background: #f7f9fc; }
+        .btn-view { background: #00a8e8; color: #fff; border: none; font-weight: 600; padding: 0.5rem 1rem; border-radius: 6px; font-size: 0.85rem; }
+        .btn-view:hover { background: #0087b3; color: #fff; text-decoration: none; }
+        .severity-critical { color: #e63946; font-weight: 700; }
+        .severity-high { color: #f77f00; font-weight: 700; }
+        .severity-medium { color: #fcbf49; font-weight: 700; }
+        .severity-low { color: #00a8e8; font-weight: 700; }
+        .section-title { font-size: 1.3rem; font-weight: 700; color: #001f3f; margin: 2rem 0 1.5rem 0; }
+        .empty-state { text-align: center; padding: 3rem; color: #6b7d94; }
+        .empty-state-icon { font-size: 3rem; opacity: 0.5; margin-bottom: 1rem; }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-dark">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="/">🛡️ AegisScanner</a>
+            <span class="text-light">Security Dashboard</span>
+        </div>
+    </nav>
+    
+    <div class="container-fluid">
+        <div class="row">
+            <!-- Sidebar -->
+            <nav class="col-lg-2 d-none d-lg-block sidebar p-4">
+                <div class="position-sticky">
+                    <h6 style="color:#a4b5cc; font-size:0.85rem; text-transform:uppercase; letter-spacing:1px; margin-bottom:1.5rem;">Menu</h6>
+                    <ul class="nav flex-column">
+                        <li class="nav-item">
+                            <a class="nav-link {% if active=='dashboard' %}active{% endif %}" href="/dashboard">📊 Dashboard</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link {% if active=='scans' %}active{% endif %}" href="/scans">📋 Scan History</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link {% if active=='targets' %}active{% endif %}" href="/targets">🎯 Targets</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link {% if active=='reports' %}active{% endif %}" href="/reports">📄 Reports</a>
+                        </li>
+                        <li class="nav-item" style="border-top:1px solid #2a3d52; padding-top:1rem; margin-top:1rem;">
+                            <a class="nav-link" href="/scan">➕ New Scan</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="/">🏠 Home</a>
+                        </li>
+                    </ul>
+                </div>
+            </nav>
+            
+            <!-- Main Content -->
+            <main class="col-lg-10 p-4">
+                {% if active == 'dashboard' or not active %}
+                <div class="dashboard-header">
+                    <h1>Security Dashboard</h1>
+                    <p>Monitor and manage your vulnerability scans and security posture.</p>
+                </div>
+                <div class="row g-4 mb-4">
+                    <div class="col-md-3 col-sm-6">
+                        <div class="metric-card">
+                            <div class="metric-label">Total Scans</div>
+                            <div class="metric-value">{{ stats.total_scans }}</div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6">
+                        <div class="metric-card">
+                            <div class="metric-label">Unique Targets</div>
+                            <div class="metric-value">{{ stats.unique_targets }}</div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6">
+                        <div class="metric-card critical">
+                            <div class="metric-label">Critical Findings</div>
+                            <div class="metric-value">{{ stats.critical_findings }}</div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6">
+                        <div class="metric-card">
+                            <div class="metric-label">Last Scan</div>
+                            <div class="metric-value" style="font-size:1rem;">{{ stats.last_scan }}</div>
+                        </div>
+                    </div>
+                </div>
+                <h2 class="section-title">Recent Scans</h2>
+                <div class="table-card">
+                    {% if recent_scans|length > 0 %}
+                    <table class="table table-hover mb-0">
+                        <thead>
+                            <tr>
+                                <th>Scan ID</th>
+                                <th>Target</th>
+                                <th>Date</th>
+                                <th class="text-center">Critical</th>
+                                <th class="text-center">High</th>
+                                <th class="text-center">Medium</th>
+                                <th class="text-center">Low</th>
+                                <th class="text-center">Action</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            {% for scan in recent_scans %}
+                            <tr>
+                                <td><code>{{ scan.id }}</code></td>
+                                <td>{{ scan.target }}</td>
+                                <td>{{ scan.date }}</td>
+                                <td class="text-center"><span class="severity-critical">{{ scan.critical }}</span></td>
+                                <td class="text-center"><span class="severity-high">{{ scan.high }}</span></td>
+                                <td class="text-center"><span class="severity-medium">{{ scan.medium }}</span></td>
+                                <td class="text-center"><span class="severity-low">{{ scan.low }}</span></td>
+                                <td class="text-center"><a href="/report/{{ scan.id }}" class="btn-view">View Report</a></td>
+                            </tr>
+                            {% endfor %}
+                        </tbody>
+                    </table>
+                    {% else %}
+                    <div class="empty-state">
+                        <div class="empty-state-icon">📭</div>
+                        <p>No scans available. <a href="/scan">Start a new scan</a></p>
+                    </div>
+                    {% endif %}
+                </div>
+                {% endif %}
+                {% if active == 'scans' %}
+                <h2 class="section-title">All Scans</h2>
+                <div class="table-card">
+                    {% if recent_scans|length > 0 %}
+                    <table class="table table-hover mb-0">
+                        <thead>
+                            <tr>
+                                <th>Scan ID</th>
+                                <th>Target</th>
+                                <th>Date</th>
+                                <th class="text-center">Critical</th>
+                                <th class="text-center">High</th>
+                                <th class="text-center">Medium</th>
+                                <th class="text-center">Low</th>
+                                <th class="text-center">Action</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            {% for scan in recent_scans %}
+                            <tr>
+                                <td><code>{{ scan.id }}</code></td>
+                                <td>{{ scan.target }}</td>
+                                <td>{{ scan.date }}</td>
+                                <td class="text-center"><span class="severity-critical">{{ scan.critical }}</span></td>
+                                <td class="text-center"><span class="severity-high">{{ scan.high }}</span></td>
+                                <td class="text-center"><span class="severity-medium">{{ scan.medium }}</span></td>
+                                <td class="text-center"><span class="severity-low">{{ scan.low }}</span></td>
+                                <td class="text-center"><a href="/report/{{ scan.id }}" class="btn-view">View Report</a></td>
+                            </tr>
+                            {% endfor %}
+                        </tbody>
+                    </table>
+                    {% else %}
+                    <div class="empty-state">
+                        <div class="empty-state-icon">📭</div>
+                        <p>No scans available. <a href="/scan">Start a new scan</a></p>
+                    </div>
+                    {% endif %}
+                </div>
+                {% endif %}
+                {% if active == 'targets' %}
+                <h2 class="section-title">All Targets</h2>
+                <div class="table-card">
+                    {% if targets|length > 0 %}
+                    <table class="table table-hover mb-0">
+                        <thead>
+                            <tr>
+                                <th>Target URL</th>
+                                <th class="text-center">Action</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            {% for t in targets %}
+                            <tr>
+                                <td>{{ t }}</td>
+                                <td class="text-center"><a href="/scans?target={{ t }}" class="btn-view">View Scans</a></td>
+                            </tr>
+                            {% endfor %}
+                        </tbody>
+                    </table>
+                    {% else %}
+                    <div class="empty-state">
+                        <div class="empty-state-icon">🎯</div>
+                        <p>No targets scanned yet. <a href="/scan">Start a scan</a></p>
+                    </div>
+                    {% endif %}
+                </div>
+                {% endif %}
+            </main>
+        </div>
+    </div>
+</body>
+</html>

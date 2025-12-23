@@ -1,0 +1,124 @@
+<!-- report_pro.html - Professional exportable HTML report for AegisScanner -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AegisScanner Professional Report</title>
+    <link rel="stylesheet" href="../static/styles.css">
+    <style>
+        .cover {
+            text-align: center;
+            margin-top: 60px;
+            margin-bottom: 60px;
+        }
+        .section-title {
+            color: #00fff7;
+            margin-top: 40px;
+            margin-bottom: 16px;
+            font-size: 1.5em;
+        }
+        .risk-table th, .risk-table td {
+            text-align: center;
+        }
+        .owasp-matrix th, .owasp-matrix td {
+            text-align: center;
+        }
+        .severity-critical { color: #ff4c4c; font-weight: bold; }
+        .severity-high { color: #ff9800; font-weight: bold; }
+        .severity-medium { color: #ffc107; font-weight: bold; }
+        .severity-low { color: #00fff7; font-weight: bold; }
+        .finding-block { background: #232733; border-radius: 8px; margin-bottom: 32px; padding: 24px; box-shadow: 0 0 8px #0ff2; }
+        .recommendation-list { margin-left: 24px; }
+    </style>
+</head>
+<body>
+    <!-- 1. Cover / Branding -->
+    <div class="cover">
+        <h1 class="logo">AegisScanner</h1>
+        <h2>Automated Web Application Security Assessment</h2>
+        <p><strong>Target URL:</strong> {{ result.target_url }}</p>
+        <p><strong>Scan Date & Time:</strong> {{ result.scan_time }}</p>
+        <p><strong>Scan Type:</strong> Automated OWASP Top 10 Scan</p>
+    </div>
+
+    <!-- 2. Executive Summary -->
+    <div class="section-title">Executive Summary</div>
+    <p>{{ result.exec_summary }}</p>
+    <ul>
+        <li><strong>Overall Risk Posture:</strong> {{ result.risk_posture }}</li>
+        <li><strong>Critical Findings:</strong> {{ result.severity_counts.Critical }}</li>
+        <li><strong>High Findings:</strong> {{ result.severity_counts.High }}</li>
+        <li><strong>Medium Findings:</strong> {{ result.severity_counts.Medium }}</li>
+        <li><strong>Low Findings:</strong> {{ result.severity_counts.Low }}</li>
+    </ul>
+
+    <!-- 3. Scan Scope & Methodology -->
+    <div class="section-title">Scan Scope & Methodology</div>
+    <ul>
+        <li>Reconnaissance</li>
+        <li>Technology fingerprinting</li>
+        <li>Service enumeration</li>
+        <li>WAF detection</li>
+        <li>OWASP Top 10 automated checks</li>
+        <li>Injection testing (XSS, SQLi where applicable)</li>
+        <li>Header and transport security analysis</li>
+    </ul>
+
+    <!-- 4. Risk Summary Table -->
+    <div class="section-title">Risk Summary Table</div>
+    <table class="risk-table">
+        <tr><th>Severity</th><th>Count</th></tr>
+        <tr><td class="severity-critical">Critical</td><td>{{ result.severity_counts.Critical }}</td></tr>
+        <tr><td class="severity-high">High</td><td>{{ result.severity_counts.High }}</td></tr>
+        <tr><td class="severity-medium">Medium</td><td>{{ result.severity_counts.Medium }}</td></tr>
+        <tr><td class="severity-low">Low</td><td>{{ result.severity_counts.Low }}</td></tr>
+    </table>
+
+    <!-- 5. OWASP Top 10 Coverage Matrix -->
+    <div class="section-title">OWASP Top 10 Coverage Matrix</div>
+    <table class="owasp-matrix">
+        <tr><th>OWASP ID</th><th>Category</th><th>Status</th></tr>
+        {% for owasp in result.owasp_matrix %}
+        <tr>
+            <td>{{ owasp.id }}</td>
+            <td>{{ owasp.category }}</td>
+            <td>{{ owasp.status }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+
+    <!-- 6. Detailed Technical Findings -->
+    <div class="section-title">Detailed Technical Findings</div>
+    {% for finding in result.grouped_findings %}
+    <div class="finding-block">
+        <h3>{{ finding.name }}</h3>
+        <p><strong>Severity:</strong> <span class="severity-{{ finding.severity|lower }}">{{ finding.severity }}</span></p>
+        <p><strong>OWASP Category:</strong> {{ finding.owasp_category }}</p>
+        <p><strong>Affected URLs/Endpoints:</strong> {{ finding.affected_urls|join(', ') }}</p>
+        <p><strong>Affected Service/Port:</strong> {{ finding.affected_service or 'N/A' }}</p>
+        <p><strong>Description:</strong> {{ finding.description }}</p>
+        <p><strong>Impact:</strong> {{ finding.impact }}</p>
+        <p><strong>Proof of Concept:</strong></p>
+        <ul>
+            {% for poc in finding.evidence %}
+            <li><pre>{{ poc }}</pre></li>
+            {% endfor %}
+        </ul>
+        <p><strong>Recommendation:</strong> {{ finding.recommendation }}</p>
+    </div>
+    {% endfor %}
+
+    <!-- 7. General Security Recommendations -->
+    <div class="section-title">General Security Recommendations</div>
+    <ul class="recommendation-list">
+        {% for rec in result.general_recommendations %}
+        <li>{{ rec }}</li>
+        {% endfor %}
+    </ul>
+
+    <!-- 8. Legal Disclaimer -->
+    <div class="section-title">Legal Disclaimer</div>
+    <p>This report was generated by an automated tool (AegisScanner). Some findings may be false positives. Ensure you have proper authorization to scan the target. The authors are not responsible for misuse or damages resulting from this assessment.</p>
+    <footer style="margin-top:32px; color:#888; font-size:0.9em; text-align:center;">Report generated by AegisScanner &copy; 2025</footer>
+</body>
+</html>

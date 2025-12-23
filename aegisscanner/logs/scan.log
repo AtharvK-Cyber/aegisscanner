@@ -1,0 +1,404 @@
+2025-12-23 16:40:44,575 INFO [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-23 16:40:44,575 INFO [33mPress CTRL+C to quit[0m
+2025-12-23 16:40:44,575 INFO  * Restarting with stat
+2025-12-23 16:40:44,715 WARNING  * Debugger is active!
+2025-12-23 16:40:44,721 INFO  * Debugger PIN: 679-914-163
+2025-12-23 16:42:11,736 INFO [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-23 16:42:11,736 INFO [33mPress CTRL+C to quit[0m
+2025-12-23 16:42:11,736 INFO  * Restarting with stat
+2025-12-23 16:42:11,880 WARNING  * Debugger is active!
+2025-12-23 16:42:11,882 INFO  * Debugger PIN: 679-914-163
+2025-12-23 16:42:38,122 INFO 127.0.0.1 - - [23/Dec/2025 16:42:38] "GET / HTTP/1.1" 200 -
+2025-12-23 16:42:38,152 INFO 127.0.0.1 - - [23/Dec/2025 16:42:38] "GET /static/styles.css HTTP/1.1" 200 -
+2025-12-23 16:42:38,248 INFO 127.0.0.1 - - [23/Dec/2025 16:42:38] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-12-23 16:43:46,761 ERROR [TechDetect] whatweb error: [Errno 2] No such file or directory: 'whatweb'
+2025-12-23 16:43:46,785 ERROR [WAFDetect] wafw00f error: [Errno 2] No such file or directory: 'wafw00f'
+2025-12-23 16:43:49,923 INFO 127.0.0.1 - - [23/Dec/2025 16:43:49] "[32mPOST / HTTP/1.1[0m" 302 -
+2025-12-23 16:43:49,934 INFO 127.0.0.1 - - [23/Dec/2025 16:43:49] "GET /results/20251223111333 HTTP/1.1" 200 -
+2025-12-23 16:43:49,958 INFO 127.0.0.1 - - [23/Dec/2025 16:43:49] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+2025-12-23 16:52:09,809 INFO [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-23 16:52:09,810 INFO [33mPress CTRL+C to quit[0m
+2025-12-23 16:52:09,810 INFO  * Restarting with stat
+2025-12-23 16:52:09,958 WARNING  * Debugger is active!
+2025-12-23 16:52:09,964 INFO  * Debugger PIN: 679-914-163
+2025-12-23 16:52:12,250 INFO 127.0.0.1 - - [23/Dec/2025 16:52:12] "GET /results/20251223111333 HTTP/1.1" 200 -
+2025-12-23 16:52:12,271 INFO 127.0.0.1 - - [23/Dec/2025 16:52:12] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+2025-12-23 16:52:14,643 INFO 127.0.0.1 - - [23/Dec/2025 16:52:14] "GET /results/20251223111333 HTTP/1.1" 200 -
+2025-12-23 16:52:14,663 INFO 127.0.0.1 - - [23/Dec/2025 16:52:14] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+2025-12-23 16:52:24,755 INFO 127.0.0.1 - - [23/Dec/2025 16:52:24] "GET / HTTP/1.1" 200 -
+2025-12-23 16:52:24,776 INFO 127.0.0.1 - - [23/Dec/2025 16:52:24] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+2025-12-23 16:53:00,468 INFO 127.0.0.1 - - [23/Dec/2025 16:53:00] "[32mPOST / HTTP/1.1[0m" 302 -
+2025-12-23 16:53:00,473 INFO 127.0.0.1 - - [23/Dec/2025 16:53:00] "GET /results/20251223112231 HTTP/1.1" 200 -
+2025-12-23 16:53:00,493 INFO 127.0.0.1 - - [23/Dec/2025 16:53:00] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+2025-12-23 16:54:15,167 INFO 127.0.0.1 - - [23/Dec/2025 16:54:15] "GET /download/20251223112231 HTTP/1.1" 200 -
+2025-12-23 17:00:47,290 INFO  * Detected change in '/home/ak/aegisscanner/core/vuln_scanner.py', reloading
+2025-12-23 17:00:47,321 INFO  * Restarting with stat
+2025-12-23 17:00:47,570 WARNING  * Debugger is active!
+2025-12-23 17:00:47,577 INFO  * Debugger PIN: 679-914-163
+2025-12-23 17:01:55,458 INFO [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-23 17:01:55,458 INFO [33mPress CTRL+C to quit[0m
+2025-12-23 17:01:55,458 INFO  * Restarting with stat
+2025-12-23 17:01:55,591 WARNING  * Debugger is active!
+2025-12-23 17:01:55,593 INFO  * Debugger PIN: 679-914-163
+2025-12-23 17:16:17,004 INFO [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-23 17:16:17,004 INFO [33mPress CTRL+C to quit[0m
+2025-12-23 17:16:17,004 INFO  * Restarting with stat
+2025-12-23 17:16:17,154 WARNING  * Debugger is active!
+2025-12-23 17:16:17,157 INFO  * Debugger PIN: 103-941-580
+2025-12-23 17:16:19,668 INFO 127.0.0.1 - - [23/Dec/2025 17:16:19] "GET /results/20251223112231 HTTP/1.1" 200 -
+2025-12-23 17:16:19,691 INFO 127.0.0.1 - - [23/Dec/2025 17:16:19] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+2025-12-23 17:16:19,717 INFO 127.0.0.1 - - [23/Dec/2025 17:16:19] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-12-23 17:16:25,315 INFO 127.0.0.1 - - [23/Dec/2025 17:16:25] "GET / HTTP/1.1" 200 -
+2025-12-23 17:16:25,338 INFO 127.0.0.1 - - [23/Dec/2025 17:16:25] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+2025-12-23 17:17:09,427 INFO 127.0.0.1 - - [23/Dec/2025 17:17:09] "[32mPOST / HTTP/1.1[0m" 302 -
+2025-12-23 17:17:09,432 INFO 127.0.0.1 - - [23/Dec/2025 17:17:09] "GET /results/20251223114630 HTTP/1.1" 200 -
+2025-12-23 17:17:09,455 INFO 127.0.0.1 - - [23/Dec/2025 17:17:09] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+2025-12-23 17:17:25,335 INFO 127.0.0.1 - - [23/Dec/2025 17:17:25] "GET /download/20251223114630 HTTP/1.1" 200 -
+2025-12-23 17:38:23,314 INFO [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-23 17:38:23,314 INFO [33mPress CTRL+C to quit[0m
+2025-12-23 17:38:23,315 INFO  * Restarting with stat
+2025-12-23 17:38:23,465 WARNING  * Debugger is active!
+2025-12-23 17:38:23,497 INFO  * Debugger PIN: 847-130-983
+2025-12-23 17:38:31,839 INFO 127.0.0.1 - - [23/Dec/2025 17:38:31] "GET / HTTP/1.1" 200 -
+2025-12-23 17:38:31,866 INFO 127.0.0.1 - - [23/Dec/2025 17:38:31] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+2025-12-23 17:39:19,492 INFO 127.0.0.1 - - [23/Dec/2025 17:39:19] "[32mPOST / HTTP/1.1[0m" 302 -
+2025-12-23 17:39:19,500 INFO 127.0.0.1 - - [23/Dec/2025 17:39:19] "GET /results/20251223120839 HTTP/1.1" 200 -
+2025-12-23 17:39:19,525 INFO 127.0.0.1 - - [23/Dec/2025 17:39:19] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+2025-12-23 17:40:32,645 INFO 127.0.0.1 - - [23/Dec/2025 17:40:32] "GET / HTTP/1.1" 200 -
+2025-12-23 17:40:32,668 INFO 127.0.0.1 - - [23/Dec/2025 17:40:32] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+2025-12-23 17:40:43,627 INFO 127.0.0.1 - - [23/Dec/2025 17:40:43] "[32mPOST / HTTP/1.1[0m" 302 -
+2025-12-23 17:40:43,635 INFO 127.0.0.1 - - [23/Dec/2025 17:40:43] "GET /results/20251223121035 HTTP/1.1" 200 -
+2025-12-23 17:40:43,657 INFO 127.0.0.1 - - [23/Dec/2025 17:40:43] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+2025-12-23 17:49:17,928 INFO [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-23 17:49:17,928 INFO [33mPress CTRL+C to quit[0m
+2025-12-23 17:49:17,928 INFO  * Restarting with stat
+2025-12-23 17:49:18,088 WARNING  * Debugger is active!
+2025-12-23 17:49:18,093 INFO  * Debugger PIN: 847-130-983
+2025-12-23 17:49:26,148 INFO 127.0.0.1 - - [23/Dec/2025 17:49:26] "GET / HTTP/1.1" 200 -
+2025-12-23 17:49:26,173 INFO 127.0.0.1 - - [23/Dec/2025 17:49:26] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+2025-12-23 17:49:34,690 INFO 127.0.0.1 - - [23/Dec/2025 17:49:34] "POST / HTTP/1.1" 200 -
+2025-12-23 17:49:34,712 INFO 127.0.0.1 - - [23/Dec/2025 17:49:34] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+2025-12-23 17:49:41,104 INFO 127.0.0.1 - - [23/Dec/2025 17:49:41] "POST / HTTP/1.1" 200 -
+2025-12-23 17:49:41,125 INFO 127.0.0.1 - - [23/Dec/2025 17:49:41] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+2025-12-23 17:50:00,197 INFO 127.0.0.1 - - [23/Dec/2025 17:50:00] "POST / HTTP/1.1" 200 -
+2025-12-23 17:50:00,217 INFO 127.0.0.1 - - [23/Dec/2025 17:50:00] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+2025-12-23 17:50:47,484 INFO 127.0.0.1 - - [23/Dec/2025 17:50:47] "[32mPOST / HTTP/1.1[0m" 302 -
+2025-12-23 17:50:47,494 INFO 127.0.0.1 - - [23/Dec/2025 17:50:47] "GET /results/20251223122005 HTTP/1.1" 200 -
+2025-12-23 17:50:47,517 INFO 127.0.0.1 - - [23/Dec/2025 17:50:47] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+2025-12-23 17:53:00,139 INFO  * Detected change in '/home/ak/aegisscanner/app.py', reloading
+2025-12-23 17:53:00,171 INFO  * Restarting with stat
+2025-12-23 17:55:30,192 INFO [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-23 17:55:30,192 INFO [33mPress CTRL+C to quit[0m
+2025-12-23 17:55:30,193 INFO  * Restarting with stat
+2025-12-23 17:55:30,352 WARNING  * Debugger is active!
+2025-12-23 17:55:30,357 INFO  * Debugger PIN: 847-130-983
+2025-12-23 17:55:36,225 INFO 127.0.0.1 - - [23/Dec/2025 17:55:36] "GET / HTTP/1.1" 200 -
+2025-12-23 17:55:36,272 INFO 127.0.0.1 - - [23/Dec/2025 17:55:36] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+2025-12-23 17:55:38,063 INFO 127.0.0.1 - - [23/Dec/2025 17:55:38] "GET / HTTP/1.1" 200 -
+2025-12-23 17:55:38,080 INFO 127.0.0.1 - - [23/Dec/2025 17:55:38] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+2025-12-23 17:56:24,441 INFO 127.0.0.1 - - [23/Dec/2025 17:56:24] "[32mPOST / HTTP/1.1[0m" 302 -
+2025-12-23 17:56:24,449 INFO 127.0.0.1 - - [23/Dec/2025 17:56:24] "GET /results/20251223122543 HTTP/1.1" 200 -
+2025-12-23 17:56:24,475 INFO 127.0.0.1 - - [23/Dec/2025 17:56:24] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+2025-12-23 17:56:45,419 INFO 127.0.0.1 - - [23/Dec/2025 17:56:45] "[33mGET /Dashboard HTTP/1.1[0m" 404 -
+2025-12-23 17:56:50,407 INFO 127.0.0.1 - - [23/Dec/2025 17:56:50] "[33mGET /dashboard HTTP/1.1[0m" 404 -
+2025-12-23 17:58:36,109 INFO [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-23 17:58:36,109 INFO [33mPress CTRL+C to quit[0m
+2025-12-23 17:58:36,110 INFO  * Restarting with stat
+2025-12-23 17:58:36,279 WARNING  * Debugger is active!
+2025-12-23 17:58:36,285 INFO  * Debugger PIN: 847-130-983
+2025-12-23 17:58:41,451 INFO 127.0.0.1 - - [23/Dec/2025 17:58:41] "GET / HTTP/1.1" 200 -
+2025-12-23 17:58:41,480 INFO 127.0.0.1 - - [23/Dec/2025 17:58:41] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+2025-12-23 17:59:27,131 INFO 127.0.0.1 - - [23/Dec/2025 17:59:27] "[32mPOST / HTTP/1.1[0m" 302 -
+2025-12-23 17:59:27,139 INFO 127.0.0.1 - - [23/Dec/2025 17:59:27] "GET /results/20251223122847 HTTP/1.1" 200 -
+2025-12-23 17:59:27,168 INFO 127.0.0.1 - - [23/Dec/2025 17:59:27] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+2025-12-23 18:01:12,664 INFO  * Detected change in '/home/ak/aegisscanner/app.py', reloading
+2025-12-23 18:01:12,695 INFO  * Restarting with stat
+2025-12-23 18:01:12,945 WARNING  * Debugger is active!
+2025-12-23 18:01:12,951 INFO  * Debugger PIN: 847-130-983
+2025-12-23 18:05:00,358 INFO [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-23 18:05:00,358 INFO [33mPress CTRL+C to quit[0m
+2025-12-23 18:05:00,358 INFO  * Restarting with stat
+2025-12-23 18:05:00,500 WARNING  * Debugger is active!
+2025-12-23 18:05:00,502 INFO  * Debugger PIN: 847-130-983
+2025-12-23 18:05:10,187 INFO 127.0.0.1 - - [23/Dec/2025 18:05:10] "GET / HTTP/1.1" 200 -
+2025-12-23 18:05:14,293 INFO 127.0.0.1 - - [23/Dec/2025 18:05:14] "GET /scan HTTP/1.1" 200 -
+2025-12-23 18:05:14,316 INFO 127.0.0.1 - - [23/Dec/2025 18:05:14] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+2025-12-23 18:06:04,115 INFO 127.0.0.1 - - [23/Dec/2025 18:06:04] "[32mPOST /scan HTTP/1.1[0m" 302 -
+2025-12-23 18:06:04,127 INFO 127.0.0.1 - - [23/Dec/2025 18:06:04] "GET /results/20251223123523 HTTP/1.1" 200 -
+2025-12-23 18:06:04,149 INFO 127.0.0.1 - - [23/Dec/2025 18:06:04] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+2025-12-23 18:09:38,104 INFO [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-23 18:09:38,104 INFO [33mPress CTRL+C to quit[0m
+2025-12-23 18:09:38,104 INFO  * Restarting with stat
+2025-12-23 18:09:38,272 WARNING  * Debugger is active!
+2025-12-23 18:09:38,278 INFO  * Debugger PIN: 847-130-983
+2025-12-23 18:09:44,883 INFO 127.0.0.1 - - [23/Dec/2025 18:09:44] "GET / HTTP/1.1" 200 -
+2025-12-23 18:09:46,706 INFO 127.0.0.1 - - [23/Dec/2025 18:09:46] "GET /scan HTTP/1.1" 200 -
+2025-12-23 18:10:35,560 INFO 127.0.0.1 - - [23/Dec/2025 18:10:35] "[32mPOST /scan HTTP/1.1[0m" 302 -
+2025-12-23 18:10:35,570 INFO 127.0.0.1 - - [23/Dec/2025 18:10:35] "GET /results/20251223123951 HTTP/1.1" 200 -
+2025-12-23 18:10:35,599 INFO 127.0.0.1 - - [23/Dec/2025 18:10:35] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+2025-12-23 18:10:47,778 INFO 127.0.0.1 - - [23/Dec/2025 18:10:47] "[35m[1mGET /download/20251223123951 HTTP/1.1[0m" 500 -
+2025-12-23 18:10:47,800 INFO 127.0.0.1 - - [23/Dec/2025 18:10:47] "GET /download/20251223123951?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
+2025-12-23 18:10:47,806 INFO 127.0.0.1 - - [23/Dec/2025 18:10:47] "GET /download/20251223123951?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+2025-12-23 18:10:47,814 INFO 127.0.0.1 - - [23/Dec/2025 18:10:47] "GET /download/20251223123951?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+2025-12-23 18:10:47,839 INFO 127.0.0.1 - - [23/Dec/2025 18:10:47] "GET /download/20251223123951?__debugger__=yes&cmd=resource&f=console.png&s=Bs8PmVi0o8Q2x5hnN7dh HTTP/1.1" 200 -
+2025-12-23 18:10:47,862 INFO 127.0.0.1 - - [23/Dec/2025 18:10:47] "GET /download/20251223123951?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+2025-12-23 18:11:03,023 INFO 127.0.0.1 - - [23/Dec/2025 18:11:03] "[33mGET /reports HTTP/1.1[0m" 404 -
+2025-12-23 18:11:05,070 INFO 127.0.0.1 - - [23/Dec/2025 18:11:05] "[33mGET /dashboard HTTP/1.1[0m" 404 -
+2025-12-23 18:11:07,834 INFO 127.0.0.1 - - [23/Dec/2025 18:11:07] "GET / HTTP/1.1" 200 -
+2025-12-23 18:11:09,217 INFO 127.0.0.1 - - [23/Dec/2025 18:11:09] "[33mGET /reports HTTP/1.1[0m" 404 -
+2025-12-23 18:13:12,445 INFO [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-23 18:13:12,445 INFO [33mPress CTRL+C to quit[0m
+2025-12-23 18:13:12,446 INFO  * Restarting with stat
+2025-12-23 18:13:12,614 WARNING  * Debugger is active!
+2025-12-23 18:13:12,620 INFO  * Debugger PIN: 847-130-983
+2025-12-23 18:13:17,208 INFO 127.0.0.1 - - [23/Dec/2025 18:13:17] "GET / HTTP/1.1" 200 -
+2025-12-23 18:13:18,952 INFO 127.0.0.1 - - [23/Dec/2025 18:13:18] "[33mGET /reports HTTP/1.1[0m" 404 -
+2025-12-23 18:13:20,587 INFO 127.0.0.1 - - [23/Dec/2025 18:13:20] "[33mGET /dashboard HTTP/1.1[0m" 404 -
+2025-12-23 18:13:21,924 INFO 127.0.0.1 - - [23/Dec/2025 18:13:21] "[33mGET /dashboard HTTP/1.1[0m" 404 -
+2025-12-23 18:13:22,795 INFO 127.0.0.1 - - [23/Dec/2025 18:13:22] "[33mGET /reports HTTP/1.1[0m" 404 -
+2025-12-23 18:13:24,026 INFO 127.0.0.1 - - [23/Dec/2025 18:13:24] "GET /scan HTTP/1.1" 200 -
+2025-12-23 18:14:15,211 INFO 127.0.0.1 - - [23/Dec/2025 18:14:15] "[32mPOST /scan HTTP/1.1[0m" 302 -
+2025-12-23 18:14:15,220 INFO 127.0.0.1 - - [23/Dec/2025 18:14:15] "GET /results/20251223124330 HTTP/1.1" 200 -
+2025-12-23 18:14:15,257 INFO 127.0.0.1 - - [23/Dec/2025 18:14:15] "[36mGET /static/styles.css HTTP/1.1[0m" 304 -
+2025-12-23 18:14:19,204 INFO 127.0.0.1 - - [23/Dec/2025 18:14:19] "[35m[1mGET /download/20251223124330 HTTP/1.1[0m" 500 -
+2025-12-23 18:14:19,228 INFO 127.0.0.1 - - [23/Dec/2025 18:14:19] "GET /download/20251223124330?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
+2025-12-23 18:14:19,233 INFO 127.0.0.1 - - [23/Dec/2025 18:14:19] "GET /download/20251223124330?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+2025-12-23 18:14:19,238 INFO 127.0.0.1 - - [23/Dec/2025 18:14:19] "GET /download/20251223124330?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+2025-12-23 18:14:19,254 INFO 127.0.0.1 - - [23/Dec/2025 18:14:19] "GET /download/20251223124330?__debugger__=yes&cmd=resource&f=console.png&s=tTKsJEJJF8vh8zzMbZJ4 HTTP/1.1" 200 -
+2025-12-23 18:14:19,278 INFO 127.0.0.1 - - [23/Dec/2025 18:14:19] "GET /download/20251223124330?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+2025-12-23 18:14:38,337 INFO [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-23 18:14:38,337 INFO [33mPress CTRL+C to quit[0m
+2025-12-23 18:14:38,337 INFO  * Restarting with stat
+2025-12-23 18:14:38,489 WARNING  * Debugger is active!
+2025-12-23 18:14:38,491 INFO  * Debugger PIN: 847-130-983
+2025-12-23 18:14:44,396 INFO 127.0.0.1 - - [23/Dec/2025 18:14:44] "GET / HTTP/1.1" 200 -
+2025-12-23 18:14:45,797 INFO 127.0.0.1 - - [23/Dec/2025 18:14:45] "GET /scan HTTP/1.1" 200 -
+2025-12-23 18:14:47,700 INFO 127.0.0.1 - - [23/Dec/2025 18:14:47] "[33mGET /reports HTTP/1.1[0m" 404 -
+2025-12-23 18:18:38,776 INFO [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-23 18:18:38,776 INFO [33mPress CTRL+C to quit[0m
+2025-12-23 18:18:38,777 INFO  * Restarting with stat
+2025-12-23 18:18:38,948 WARNING  * Debugger is active!
+2025-12-23 18:18:38,954 INFO  * Debugger PIN: 847-130-983
+2025-12-23 18:18:42,129 INFO 127.0.0.1 - - [23/Dec/2025 18:18:42] "GET / HTTP/1.1" 200 -
+2025-12-23 18:18:44,583 INFO 127.0.0.1 - - [23/Dec/2025 18:18:44] "[33mGET /reports HTTP/1.1[0m" 404 -
+2025-12-23 18:18:45,857 INFO 127.0.0.1 - - [23/Dec/2025 18:18:45] "[33mGET /dashboard HTTP/1.1[0m" 404 -
+2025-12-23 18:18:46,902 INFO 127.0.0.1 - - [23/Dec/2025 18:18:46] "GET /scan HTTP/1.1" 200 -
+2025-12-23 18:19:02,968 INFO 127.0.0.1 - - [23/Dec/2025 18:19:02] "[33mGET /dashboard HTTP/1.1[0m" 404 -
+2025-12-23 18:19:22,257 INFO 127.0.0.1 - - [23/Dec/2025 18:19:22] "[33mGET /dashboard HTTP/1.1[0m" 404 -
+2025-12-23 18:19:22,509 INFO 127.0.0.1 - - [23/Dec/2025 18:19:22] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-12-23 18:19:25,728 INFO 127.0.0.1 - - [23/Dec/2025 18:19:25] "GET / HTTP/1.1" 200 -
+2025-12-23 18:19:27,829 INFO 127.0.0.1 - - [23/Dec/2025 18:19:27] "[33mGET /reports HTTP/1.1[0m" 404 -
+2025-12-23 18:19:29,251 INFO 127.0.0.1 - - [23/Dec/2025 18:19:29] "[33mGET /dashboard HTTP/1.1[0m" 404 -
+2025-12-23 18:19:30,497 INFO 127.0.0.1 - - [23/Dec/2025 18:19:30] "GET /scan HTTP/1.1" 200 -
+2025-12-23 18:21:09,287 INFO  * Detected change in '/home/ak/aegisscanner/app.py', reloading
+2025-12-23 18:21:09,316 INFO  * Restarting with stat
+2025-12-23 18:21:09,463 WARNING  * Debugger is active!
+2025-12-23 18:21:09,465 INFO  * Debugger PIN: 847-130-983
+2025-12-23 18:21:12,510 INFO  * Detected change in '/home/ak/aegisscanner/app.py', reloading
+2025-12-23 18:21:12,543 INFO  * Restarting with stat
+2025-12-23 18:21:12,713 WARNING  * Debugger is active!
+2025-12-23 18:21:12,716 INFO  * Debugger PIN: 847-130-983
+2025-12-23 18:21:14,756 INFO  * Detected change in '/home/ak/aegisscanner/app.py', reloading
+2025-12-23 18:21:14,790 INFO  * Restarting with stat
+2025-12-23 18:21:14,959 WARNING  * Debugger is active!
+2025-12-23 18:21:14,962 INFO  * Debugger PIN: 847-130-983
+2025-12-23 18:21:37,186 INFO  * Detected change in '/home/ak/aegisscanner/test_app.py', reloading
+2025-12-23 18:21:37,218 INFO  * Restarting with stat
+2025-12-23 18:21:37,377 WARNING  * Debugger is active!
+2025-12-23 18:21:37,379 INFO  * Debugger PIN: 847-130-983
+2025-12-23 18:22:39,194 INFO [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-23 18:22:39,194 INFO [33mPress CTRL+C to quit[0m
+2025-12-23 18:22:39,194 INFO  * Restarting with stat
+2025-12-23 18:22:39,346 WARNING  * Debugger is active!
+2025-12-23 18:22:39,349 INFO  * Debugger PIN: 847-130-983
+2025-12-23 18:22:42,848 INFO 127.0.0.1 - - [23/Dec/2025 18:22:42] "GET / HTTP/1.1" 200 -
+2025-12-23 18:22:44,291 INFO 127.0.0.1 - - [23/Dec/2025 18:22:44] "[33mGET /dashboard HTTP/1.1[0m" 404 -
+2025-12-23 18:22:45,788 INFO 127.0.0.1 - - [23/Dec/2025 18:22:45] "[33mGET /reports HTTP/1.1[0m" 404 -
+2025-12-23 18:22:48,659 INFO 127.0.0.1 - - [23/Dec/2025 18:22:48] "GET /scan HTTP/1.1" 200 -
+2025-12-23 18:22:50,097 INFO 127.0.0.1 - - [23/Dec/2025 18:22:50] "[33mGET /reports HTTP/1.1[0m" 404 -
+2025-12-23 18:24:12,975 INFO [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-23 18:24:12,975 INFO [33mPress CTRL+C to quit[0m
+2025-12-23 18:24:12,975 INFO  * Restarting with stat
+2025-12-23 18:24:13,134 WARNING  * Debugger is active!
+2025-12-23 18:24:13,136 INFO  * Debugger PIN: 847-130-983
+2025-12-23 18:24:16,907 INFO 127.0.0.1 - - [23/Dec/2025 18:24:16] "[33mGET /reports HTTP/1.1[0m" 404 -
+2025-12-23 18:24:19,556 INFO 127.0.0.1 - - [23/Dec/2025 18:24:19] "GET / HTTP/1.1" 200 -
+2025-12-23 18:24:21,144 INFO 127.0.0.1 - - [23/Dec/2025 18:24:21] "[33mGET /dashboard HTTP/1.1[0m" 404 -
+2025-12-23 18:27:51,586 INFO [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-23 18:27:51,586 INFO [33mPress CTRL+C to quit[0m
+2025-12-23 18:27:51,586 INFO  * Restarting with stat
+2025-12-23 18:27:51,753 WARNING  * Debugger is active!
+2025-12-23 18:27:51,755 INFO  * Debugger PIN: 847-130-983
+2025-12-23 18:27:55,984 INFO 127.0.0.1 - - [23/Dec/2025 18:27:55] "GET / HTTP/1.1" 200 -
+2025-12-23 18:27:58,374 INFO 127.0.0.1 - - [23/Dec/2025 18:27:58] "GET /dashboard HTTP/1.1" 200 -
+2025-12-23 18:28:00,711 INFO 127.0.0.1 - - [23/Dec/2025 18:28:00] "GET /reports HTTP/1.1" 200 -
+2025-12-23 18:28:02,124 INFO 127.0.0.1 - - [23/Dec/2025 18:28:02] "GET /dashboard HTTP/1.1" 200 -
+2025-12-23 18:28:03,670 INFO 127.0.0.1 - - [23/Dec/2025 18:28:03] "[35m[1mGET /report/20251223124330 HTTP/1.1[0m" 500 -
+2025-12-23 18:28:03,913 INFO 127.0.0.1 - - [23/Dec/2025 18:28:03] "GET /report/20251223124330?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
+2025-12-23 18:28:03,998 INFO 127.0.0.1 - - [23/Dec/2025 18:28:03] "GET /report/20251223124330?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+2025-12-23 18:28:04,020 INFO 127.0.0.1 - - [23/Dec/2025 18:28:04] "GET /report/20251223124330?__debugger__=yes&cmd=resource&f=console.png&s=psbJxvuxp0eUIfxqO1LT HTTP/1.1" 200 -
+2025-12-23 18:28:04,305 INFO 127.0.0.1 - - [23/Dec/2025 18:28:04] "GET /report/20251223124330?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+2025-12-23 18:28:04,343 INFO 127.0.0.1 - - [23/Dec/2025 18:28:04] "GET /report/20251223124330?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+2025-12-23 18:28:12,961 INFO  * Detected change in '/home/ak/aegisscanner/app.py', reloading
+2025-12-23 18:28:12,991 INFO  * Restarting with stat
+2025-12-23 18:28:13,153 WARNING  * Debugger is active!
+2025-12-23 18:28:13,155 INFO  * Debugger PIN: 847-130-983
+2025-12-23 18:28:29,933 INFO 127.0.0.1 - - [23/Dec/2025 18:28:29] "GET /scans HTTP/1.1" 200 -
+2025-12-23 18:28:31,410 INFO 127.0.0.1 - - [23/Dec/2025 18:28:31] "GET /targets HTTP/1.1" 200 -
+2025-12-23 18:28:34,998 INFO 127.0.0.1 - - [23/Dec/2025 18:28:34] "GET /scans?target=http://localhost:3000/ HTTP/1.1" 200 -
+2025-12-23 18:28:36,467 INFO 127.0.0.1 - - [23/Dec/2025 18:28:36] "[35m[1mGET /report/20251223124330 HTTP/1.1[0m" 500 -
+2025-12-23 18:28:36,796 INFO 127.0.0.1 - - [23/Dec/2025 18:28:36] "[36mGET /report/20251223124330?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2025-12-23 18:28:36,802 INFO 127.0.0.1 - - [23/Dec/2025 18:28:36] "[36mGET /report/20251223124330?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2025-12-23 18:28:37,044 INFO 127.0.0.1 - - [23/Dec/2025 18:28:37] "GET /report/20251223124330?__debugger__=yes&cmd=resource&f=console.png&s=Ac5PM3uVj0CQVLa75Rc6 HTTP/1.1" 200 -
+2025-12-23 18:28:37,135 INFO 127.0.0.1 - - [23/Dec/2025 18:28:37] "[36mGET /report/20251223124330?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2025-12-23 18:28:40,673 INFO 127.0.0.1 - - [23/Dec/2025 18:28:40] "GET /reports HTTP/1.1" 200 -
+2025-12-23 18:28:43,106 INFO 127.0.0.1 - - [23/Dec/2025 18:28:43] "GET /scan HTTP/1.1" 200 -
+2025-12-23 18:28:44,512 INFO 127.0.0.1 - - [23/Dec/2025 18:28:44] "GET / HTTP/1.1" 200 -
+2025-12-23 18:28:46,601 INFO 127.0.0.1 - - [23/Dec/2025 18:28:46] "GET /dashboard HTTP/1.1" 200 -
+2025-12-23 18:33:55,778 INFO [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-23 18:33:55,778 INFO [33mPress CTRL+C to quit[0m
+2025-12-23 18:33:55,778 INFO  * Restarting with stat
+2025-12-23 18:33:55,937 WARNING  * Debugger is active!
+2025-12-23 18:33:55,939 INFO  * Debugger PIN: 847-130-983
+2025-12-23 18:34:01,215 INFO 127.0.0.1 - - [23/Dec/2025 18:34:01] "GET / HTTP/1.1" 200 -
+2025-12-23 18:34:02,975 INFO 127.0.0.1 - - [23/Dec/2025 18:34:02] "[35m[1mGET /dashboard HTTP/1.1[0m" 500 -
+2025-12-23 18:34:03,297 INFO 127.0.0.1 - - [23/Dec/2025 18:34:03] "GET /dashboard?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
+2025-12-23 18:34:03,300 INFO 127.0.0.1 - - [23/Dec/2025 18:34:03] "GET /dashboard?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+2025-12-23 18:34:03,548 INFO 127.0.0.1 - - [23/Dec/2025 18:34:03] "GET /dashboard?__debugger__=yes&cmd=resource&f=console.png&s=sSHuVdN8R4BCLLg2rhKi HTTP/1.1" 200 -
+2025-12-23 18:34:03,605 INFO 127.0.0.1 - - [23/Dec/2025 18:34:03] "GET /dashboard?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+2025-12-23 18:34:03,612 INFO 127.0.0.1 - - [23/Dec/2025 18:34:03] "GET /dashboard?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+2025-12-23 18:34:06,003 INFO 127.0.0.1 - - [23/Dec/2025 18:34:06] "GET /reports HTTP/1.1" 200 -
+2025-12-23 18:34:08,600 INFO 127.0.0.1 - - [23/Dec/2025 18:34:08] "[35m[1mGET /report/20251223124330 HTTP/1.1[0m" 500 -
+2025-12-23 18:34:08,845 INFO 127.0.0.1 - - [23/Dec/2025 18:34:08] "[36mGET /report/20251223124330?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2025-12-23 18:34:08,926 INFO 127.0.0.1 - - [23/Dec/2025 18:34:08] "[36mGET /report/20251223124330?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2025-12-23 18:34:08,930 INFO 127.0.0.1 - - [23/Dec/2025 18:34:08] "[36mGET /report/20251223124330?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2025-12-23 18:34:08,937 INFO 127.0.0.1 - - [23/Dec/2025 18:34:08] "GET /report/20251223124330?__debugger__=yes&cmd=resource&f=console.png&s=sSHuVdN8R4BCLLg2rhKi HTTP/1.1" 200 -
+2025-12-23 18:34:11,554 INFO 127.0.0.1 - - [23/Dec/2025 18:34:11] "[35m[1mGET /dashboard HTTP/1.1[0m" 500 -
+2025-12-23 18:34:11,799 INFO 127.0.0.1 - - [23/Dec/2025 18:34:11] "[36mGET /dashboard?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2025-12-23 18:34:11,882 INFO 127.0.0.1 - - [23/Dec/2025 18:34:11] "[36mGET /dashboard?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2025-12-23 18:34:11,893 INFO 127.0.0.1 - - [23/Dec/2025 18:34:11] "[36mGET /dashboard?__debugger__=yes&cmd=resource&f=console.png&s=sSHuVdN8R4BCLLg2rhKi HTTP/1.1[0m" 304 -
+2025-12-23 18:34:12,188 INFO 127.0.0.1 - - [23/Dec/2025 18:34:12] "[36mGET /dashboard?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2025-12-23 18:36:21,843 INFO [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-23 18:36:21,843 INFO [33mPress CTRL+C to quit[0m
+2025-12-23 18:36:21,844 INFO  * Restarting with stat
+2025-12-23 18:36:22,005 WARNING  * Debugger is active!
+2025-12-23 18:36:22,007 INFO  * Debugger PIN: 847-130-983
+2025-12-23 18:36:27,268 INFO 127.0.0.1 - - [23/Dec/2025 18:36:27] "GET / HTTP/1.1" 200 -
+2025-12-23 18:36:28,515 INFO 127.0.0.1 - - [23/Dec/2025 18:36:28] "[35m[1mGET /dashboard HTTP/1.1[0m" 500 -
+2025-12-23 18:36:28,840 INFO 127.0.0.1 - - [23/Dec/2025 18:36:28] "[36mGET /dashboard?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2025-12-23 18:36:28,842 INFO 127.0.0.1 - - [23/Dec/2025 18:36:28] "[36mGET /dashboard?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2025-12-23 18:36:29,089 INFO 127.0.0.1 - - [23/Dec/2025 18:36:29] "GET /dashboard?__debugger__=yes&cmd=resource&f=console.png&s=esuGvE1NK9M0aD0JhUNl HTTP/1.1" 200 -
+2025-12-23 18:36:29,148 INFO 127.0.0.1 - - [23/Dec/2025 18:36:29] "[36mGET /dashboard?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2025-12-23 18:36:30,206 INFO 127.0.0.1 - - [23/Dec/2025 18:36:30] "GET /reports HTTP/1.1" 200 -
+2025-12-23 18:36:32,095 INFO 127.0.0.1 - - [23/Dec/2025 18:36:32] "GET /reports HTTP/1.1" 200 -
+2025-12-23 18:36:33,051 INFO 127.0.0.1 - - [23/Dec/2025 18:36:33] "[35m[1mGET /report/20251223124330 HTTP/1.1[0m" 500 -
+2025-12-23 18:36:33,373 INFO 127.0.0.1 - - [23/Dec/2025 18:36:33] "[36mGET /report/20251223124330?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2025-12-23 18:36:33,378 INFO 127.0.0.1 - - [23/Dec/2025 18:36:33] "[36mGET /report/20251223124330?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2025-12-23 18:36:33,381 INFO 127.0.0.1 - - [23/Dec/2025 18:36:33] "[36mGET /report/20251223124330?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2025-12-23 18:36:33,623 INFO 127.0.0.1 - - [23/Dec/2025 18:36:33] "GET /report/20251223124330?__debugger__=yes&cmd=resource&f=console.png&s=esuGvE1NK9M0aD0JhUNl HTTP/1.1" 200 -
+2025-12-23 18:36:34,842 INFO 127.0.0.1 - - [23/Dec/2025 18:36:34] "[35m[1mGET /report/20251223124330 HTTP/1.1[0m" 500 -
+2025-12-23 18:36:35,170 INFO 127.0.0.1 - - [23/Dec/2025 18:36:35] "[36mGET /report/20251223124330?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2025-12-23 18:36:35,171 INFO 127.0.0.1 - - [23/Dec/2025 18:36:35] "[36mGET /report/20251223124330?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2025-12-23 18:36:35,421 INFO 127.0.0.1 - - [23/Dec/2025 18:36:35] "[36mGET /report/20251223124330?__debugger__=yes&cmd=resource&f=console.png&s=esuGvE1NK9M0aD0JhUNl HTTP/1.1[0m" 304 -
+2025-12-23 18:36:35,477 INFO 127.0.0.1 - - [23/Dec/2025 18:36:35] "[36mGET /report/20251223124330?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2025-12-23 18:36:37,511 INFO 127.0.0.1 - - [23/Dec/2025 18:36:37] "[35m[1mGET /dashboard HTTP/1.1[0m" 500 -
+2025-12-23 18:36:37,839 INFO 127.0.0.1 - - [23/Dec/2025 18:36:37] "[36mGET /dashboard?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2025-12-23 18:36:37,842 INFO 127.0.0.1 - - [23/Dec/2025 18:36:37] "[36mGET /dashboard?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2025-12-23 18:36:37,844 INFO 127.0.0.1 - - [23/Dec/2025 18:36:37] "[36mGET /dashboard?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2025-12-23 18:36:38,090 INFO 127.0.0.1 - - [23/Dec/2025 18:36:38] "[36mGET /dashboard?__debugger__=yes&cmd=resource&f=console.png&s=esuGvE1NK9M0aD0JhUNl HTTP/1.1[0m" 304 -
+2025-12-23 18:36:49,024 INFO [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-23 18:36:49,024 INFO [33mPress CTRL+C to quit[0m
+2025-12-23 18:36:49,024 INFO  * Restarting with stat
+2025-12-23 18:36:49,192 WARNING  * Debugger is active!
+2025-12-23 18:36:49,194 INFO  * Debugger PIN: 847-130-983
+2025-12-23 18:36:52,321 INFO 127.0.0.1 - - [23/Dec/2025 18:36:52] "[35m[1mGET /dashboard HTTP/1.1[0m" 500 -
+2025-12-23 18:36:52,562 INFO 127.0.0.1 - - [23/Dec/2025 18:36:52] "[36mGET /dashboard?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2025-12-23 18:36:52,648 INFO 127.0.0.1 - - [23/Dec/2025 18:36:52] "[36mGET /dashboard?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2025-12-23 18:36:52,660 INFO 127.0.0.1 - - [23/Dec/2025 18:36:52] "GET /dashboard?__debugger__=yes&cmd=resource&f=console.png&s=N3d7sl8qJNpZ75HN8v5h HTTP/1.1" 200 -
+2025-12-23 18:36:52,956 INFO 127.0.0.1 - - [23/Dec/2025 18:36:52] "[36mGET /dashboard?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2025-12-23 18:36:52,981 INFO 127.0.0.1 - - [23/Dec/2025 18:36:52] "[36mGET /dashboard?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2025-12-23 18:38:57,488 INFO [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-23 18:38:57,488 INFO [33mPress CTRL+C to quit[0m
+2025-12-23 18:38:57,489 INFO  * Restarting with stat
+2025-12-23 18:38:57,646 WARNING  * Debugger is active!
+2025-12-23 18:38:57,648 INFO  * Debugger PIN: 847-130-983
+2025-12-23 18:39:04,754 INFO 127.0.0.1 - - [23/Dec/2025 18:39:04] "GET / HTTP/1.1" 200 -
+2025-12-23 18:39:05,705 INFO 127.0.0.1 - - [23/Dec/2025 18:39:05] "[35m[1mGET /dashboard HTTP/1.1[0m" 500 -
+2025-12-23 18:39:06,030 INFO 127.0.0.1 - - [23/Dec/2025 18:39:06] "[36mGET /dashboard?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2025-12-23 18:39:06,034 INFO 127.0.0.1 - - [23/Dec/2025 18:39:06] "[36mGET /dashboard?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2025-12-23 18:39:06,280 INFO 127.0.0.1 - - [23/Dec/2025 18:39:06] "GET /dashboard?__debugger__=yes&cmd=resource&f=console.png&s=TZdNGOs5N61nKZhTr9ws HTTP/1.1" 200 -
+2025-12-23 18:39:07,465 INFO 127.0.0.1 - - [23/Dec/2025 18:39:07] "GET /reports HTTP/1.1" 200 -
+2025-12-23 18:39:08,758 INFO 127.0.0.1 - - [23/Dec/2025 18:39:08] "[35m[1mGET /report/20251223124330 HTTP/1.1[0m" 500 -
+2025-12-23 18:39:09,004 INFO 127.0.0.1 - - [23/Dec/2025 18:39:09] "[36mGET /report/20251223124330?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2025-12-23 18:39:09,087 INFO 127.0.0.1 - - [23/Dec/2025 18:39:09] "[36mGET /report/20251223124330?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2025-12-23 18:39:09,098 INFO 127.0.0.1 - - [23/Dec/2025 18:39:09] "GET /report/20251223124330?__debugger__=yes&cmd=resource&f=console.png&s=TZdNGOs5N61nKZhTr9ws HTTP/1.1" 200 -
+2025-12-23 18:42:22,252 INFO [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-23 18:42:22,252 INFO [33mPress CTRL+C to quit[0m
+2025-12-23 18:42:22,253 INFO  * Restarting with stat
+2025-12-23 18:42:22,414 WARNING  * Debugger is active!
+2025-12-23 18:42:22,416 INFO  * Debugger PIN: 847-130-983
+2025-12-23 18:42:28,468 INFO 127.0.0.1 - - [23/Dec/2025 18:42:28] "GET / HTTP/1.1" 200 -
+2025-12-23 18:42:29,587 INFO 127.0.0.1 - - [23/Dec/2025 18:42:29] "GET /dashboard HTTP/1.1" 200 -
+2025-12-23 18:42:32,539 INFO 127.0.0.1 - - [23/Dec/2025 18:42:32] "GET /reports HTTP/1.1" 200 -
+2025-12-23 18:42:33,459 INFO 127.0.0.1 - - [23/Dec/2025 18:42:33] "[35m[1mGET /report/20251223124330 HTTP/1.1[0m" 500 -
+2025-12-23 18:42:33,783 INFO 127.0.0.1 - - [23/Dec/2025 18:42:33] "[36mGET /report/20251223124330?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2025-12-23 18:42:33,786 INFO 127.0.0.1 - - [23/Dec/2025 18:42:33] "[36mGET /report/20251223124330?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2025-12-23 18:42:34,033 INFO 127.0.0.1 - - [23/Dec/2025 18:42:34] "GET /report/20251223124330?__debugger__=yes&cmd=resource&f=console.png&s=mQV3l9kDNzzW3NcVzS59 HTTP/1.1" 200 -
+2025-12-23 18:42:55,065 INFO 127.0.0.1 - - [23/Dec/2025 18:42:55] "[35m[1mGET /report/20251223124330 HTTP/1.1[0m" 500 -
+2025-12-23 18:42:55,388 INFO 127.0.0.1 - - [23/Dec/2025 18:42:55] "[36mGET /report/20251223124330?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2025-12-23 18:42:55,394 INFO 127.0.0.1 - - [23/Dec/2025 18:42:55] "[36mGET /report/20251223124330?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2025-12-23 18:42:55,640 INFO 127.0.0.1 - - [23/Dec/2025 18:42:55] "[36mGET /report/20251223124330?__debugger__=yes&cmd=resource&f=console.png&s=mQV3l9kDNzzW3NcVzS59 HTTP/1.1[0m" 304 -
+2025-12-23 18:44:02,732 INFO [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-23 18:44:02,732 INFO [33mPress CTRL+C to quit[0m
+2025-12-23 18:44:02,732 INFO  * Restarting with stat
+2025-12-23 18:44:02,901 WARNING  * Debugger is active!
+2025-12-23 18:44:02,903 INFO  * Debugger PIN: 847-130-983
+2025-12-23 18:44:07,488 INFO 127.0.0.1 - - [23/Dec/2025 18:44:07] "GET /report/20251223124330 HTTP/1.1" 200 -
+2025-12-23 18:44:18,563 INFO 127.0.0.1 - - [23/Dec/2025 18:44:18] "GET / HTTP/1.1" 200 -
+2025-12-23 18:44:20,102 INFO 127.0.0.1 - - [23/Dec/2025 18:44:20] "GET /scan HTTP/1.1" 200 -
+2025-12-23 18:45:12,380 INFO 127.0.0.1 - - [23/Dec/2025 18:45:12] "[32mPOST /scan HTTP/1.1[0m" 302 -
+2025-12-23 18:45:12,690 INFO 127.0.0.1 - - [23/Dec/2025 18:45:12] "GET /results/20251223131424 HTTP/1.1" 200 -
+2025-12-23 18:45:12,941 INFO 127.0.0.1 - - [23/Dec/2025 18:45:12] "GET /static/styles.css HTTP/1.1" 200 -
+2025-12-23 18:45:17,001 INFO 127.0.0.1 - - [23/Dec/2025 18:45:17] "GET /download/20251223131424 HTTP/1.1" 200 -
+2025-12-23 18:45:46,588 INFO 127.0.0.1 - - [23/Dec/2025 18:45:46] "GET / HTTP/1.1" 200 -
+2025-12-23 18:45:47,529 INFO 127.0.0.1 - - [23/Dec/2025 18:45:47] "GET /scan HTTP/1.1" 200 -
+2025-12-23 18:45:49,818 INFO 127.0.0.1 - - [23/Dec/2025 18:45:49] "POST /scan HTTP/1.1" 200 -
+2025-12-23 18:45:54,839 INFO 127.0.0.1 - - [23/Dec/2025 18:45:54] "POST /scan HTTP/1.1" 200 -
+2025-12-23 18:46:01,792 INFO 127.0.0.1 - - [23/Dec/2025 18:46:01] "POST /scan HTTP/1.1" 200 -
+2025-12-23 18:46:02,993 INFO 127.0.0.1 - - [23/Dec/2025 18:46:02] "POST /scan HTTP/1.1" 200 -
+2025-12-23 18:46:03,722 INFO 127.0.0.1 - - [23/Dec/2025 18:46:03] "POST /scan HTTP/1.1" 200 -
+2025-12-23 18:46:08,136 INFO 127.0.0.1 - - [23/Dec/2025 18:46:08] "GET / HTTP/1.1" 200 -
+2025-12-23 18:46:34,360 INFO [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-12-23 18:46:34,360 INFO [33mPress CTRL+C to quit[0m
+2025-12-23 18:46:34,361 INFO  * Restarting with stat
+2025-12-23 18:46:34,523 WARNING  * Debugger is active!
+2025-12-23 18:46:34,529 INFO  * Debugger PIN: 847-130-983
+2025-12-23 18:46:37,471 INFO 127.0.0.1 - - [23/Dec/2025 18:46:37] "GET / HTTP/1.1" 200 -
+2025-12-23 18:46:38,542 INFO 127.0.0.1 - - [23/Dec/2025 18:46:38] "GET /reports HTTP/1.1" 200 -
+2025-12-23 18:46:42,704 INFO 127.0.0.1 - - [23/Dec/2025 18:46:42] "GET /dashboard HTTP/1.1" 200 -
+2025-12-23 18:46:44,542 INFO 127.0.0.1 - - [23/Dec/2025 18:46:44] "GET /targets HTTP/1.1" 200 -
+2025-12-23 18:46:45,510 INFO 127.0.0.1 - - [23/Dec/2025 18:46:45] "GET /reports HTTP/1.1" 200 -

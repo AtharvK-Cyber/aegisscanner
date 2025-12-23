@@ -1,0 +1,50 @@
+<!-- results.html - AegisScanner scan results page -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Scan Results - AegisScanner</title>
+    <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1 class="logo">AegisScanner</h1>
+        <h2>Scan Results</h2>
+        <p><strong>Target:</strong> {{ result.target_url }}</p>
+        <p><strong>Scan Time:</strong> {{ result.scan_time }}</p>
+        <h3>Reconnaissance</h3>
+        <ul>
+            <li><strong>IP Address:</strong> {{ result.recon.ip }}</li>
+            <li><strong>Server:</strong> {{ result.recon.headers.server }}</li>
+            <li><strong>Powered By:</strong> {{ result.recon.headers.powered_by }}</li>
+            <li><strong>Directories:</strong> {{ result.recon.directories|join(', ') }}</li>
+        </ul>
+        <h3>Technologies Detected</h3>
+        <pre>{{ result.technologies|tojson(indent=2) }}</pre>
+        <h3>WAF Detection</h3>
+        <pre>{{ result.waf }}</pre>
+        <h3>Vulnerabilities</h3>
+        <table>
+            <tr>
+                <th>Name</th>
+                <th>OWASP ID</th>
+                <th>Severity</th>
+                <th>Description</th>
+                <th>Evidence</th>
+                <th>Remediation</th>
+            </tr>
+            {% for vuln in result.vulnerabilities %}
+            <tr class="severity-{{ vuln.severity|lower }}">
+                <td>{{ vuln.name }}</td>
+                <td>{{ vuln.owasp_id }}</td>
+                <td>{{ vuln.severity }}</td>
+                <td>{{ vuln.description }}</td>
+                <td><pre>{{ vuln.evidence|tojson(indent=2) }}</pre></td>
+                <td>{{ vuln.remediation }}</td>
+            </tr>
+            {% endfor %}
+        </table>
+        <a href="/download/{{ request.view_args.scan_id }}" class="download-btn">Download HTML Report</a>
+    </div>
+</body>
+</html>
